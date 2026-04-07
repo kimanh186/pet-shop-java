@@ -1,0 +1,473 @@
+/* ===== Footer Styles ===== */
+#footer {
+  background-color: #dff3ff; 
+  color: #000;
+  font-family: "Poppins", sans-serif;
+}
+
+#footer h4 {
+  color: #000;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Liên kết trong footer */
+#footer a {
+  color: #000;
+  transition: all 0.2s ease;
+}
+
+#footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+#footer .social-links a:hover {
+  color: #fff;
+  transform: scale(1.15);
+}
+
+/* Form newsletter */
+#footer form {
+  border: 1px solid #fff;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+#footer input::placeholder {
+  color: #e0f7ff;
+  opacity: 0.8;
+}
+
+#footer button {
+  color: #fff;
+}
+
+#footer button:hover {
+  color: #c1e7ff;
+}
+
+#footer p.small {
+  color: #e0f7ff;
+  opacity: 0.8;
+}
+
+
+.account-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.account-info,
+.account-orders {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-item {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.order-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.btn {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #c0ebff;
+}
+
+.btn-secondary {
+  background-color: #adb5bd;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+.section {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== Thông báo ===== */
+.message {
+  padding: 10px;
+  margin-bottom: 20px;
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+}
+
+/* ===== Bảng giỏ hàng ===== */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #000000;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table th {
+  background-color: #b8ebff;
+  color: #000000;
+}
+
+.cart-table td img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ===== Tổng tiền ===== */
+.cart-summary {
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* ===== Form thanh toán ===== */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.checkout-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.checkout-form button {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.checkout-form button:hover {
+  background-color: #005f87;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .cart-table th,
+  .cart-table td {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .cart-summary {
+    font-size: 16px;
+  }
+
+  .checkout-form input,
+  .checkout-form textarea,
+  .checkout-form button {
+    font-size: 14px;
+  }
+}
+.profile-container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  gap: 40px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.sidebar {
+  width: 250px;
+  border-right: 1px solid #e0e0e0;
+  padding-right: 20px;
+}
+
+.sidebar h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 10px 0;
+  cursor: pointer;
+  color: #444;
+  border-bottom: 1px solid #f0f0f0;
+  transition: color 0.2s;
+}
+
+.sidebar li:hover {
+  color: #007bff;
+}
+
+.sidebar li.active {
+  font-weight: 600;
+  color: #007bff;
+}
+
+.content {
+  flex: 1;
+}
+
+.content h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 6px;
+}
+
+.info-view p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.info-edit label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.info-edit input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  margin-top: 5px;
+  outline: none;
+}
+
+.info-edit input:focus {
+  border-color: #007bff;
+}
+
+.password-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  gap: 10px;
+}
+
+.password-form input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.btn {
+  background: #f5f5f5;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 8px 14px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background: #e0e0e0;
+}
+
+.btn.primary {
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+.btn.primary:hover {
+  background: #005fcc;
+}
+
+.message {
+  color: green;
+  margin-top: 15px;
+  font-weight: 600;
+}
+/* Container tổng */
+.address-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Title */
+.address-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form thêm/sửa */
+.address-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+  display: grid;
+  gap: 12px;
+}
+
+.address-form input[type="text"] {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 14px;
+}
+
+.address-form label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.address-form input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.address-form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.address-form button:hover {
+  background-color: #005fcc;
+}
+
+.address-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.address-card {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.address-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.address-card .default {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ee4d2d;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+
+.address-card .buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.address-card button {
+  flex: 1;
+  padding: 6px 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #fff;
+}
+
+.address-card button.edit {
+  background-color: #2196f3;
+}
+
+.address-card button.delete {
+  background-color: #e91e63;
+}
+
+.address-card button:hover {
+  opacity: 0.85;
+}
